@@ -34,7 +34,7 @@ hey, ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9
 
 💎 after a leg they brought me to the Czech bank Home Credit Bank.
 
-💎 At the moment I work at Kaspersky Lab Junior DevOps.
+💎 At the moment I work at Kaspersky Lab DevOps.
 
 📕 Together with work, I study at the National Research University MPEI as an Information Security Engineer.
 
